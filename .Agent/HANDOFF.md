@@ -1,7 +1,7 @@
 # Supernote Pocket Handoff
 
 - **Last Updated:** 2026-12-25
-- **Latest Change ID:** `CHG-009`
+- **Latest Change ID:** `CHG-010`
 - **Build Status:** `BUILD SUCCESSFUL` (`.\gradlew.bat assembleDebug` in 25s, exit code 0, zero Kotlin warnings)
 - **Debug APK:** `app/build/outputs/apk/debug/app-debug.apk` (97.24 MB, `arm64-v8a` only, gitignored)
 - **Target Device:** Samsung Galaxy S26 Ultra (`arm64-v8a`, Android 15 / SDK 35)
@@ -16,10 +16,9 @@
 - **Notebook Decoding:** Chaquopy `17.2.0` + Python `3.13` + `supernotelib==0.7.3` via `app/src/main/python/note_bridge.py` (`options("--no-deps")` full verified wheel closure, see `ADR-001` amendment).
 - **Security:** `ApiKeyStore.kt` stores the Gemini API key in `EncryptedSharedPreferences` (`AES256_SIV` / `AES256_GCM`) with `android:allowBackup="false"`.
 
-## Summary of Latest Changes (`CHG-009`)
-- Created `REQUIREMENTS.md` covering build prerequisites, device requirements, functional/security/privacy specs, dependency matrix, and quick-start build/install steps.
-- Hardened `.gitignore` (`*.note`, `.env`, `.env.*`, `google-services.json`, `Thumbs.db`, and unanchored `local.properties`).
-- Completed privacy scan across all 38 trackable files with zero private leaks found.
+## Summary of Latest Changes (`CHG-010`)
+- Added **Author, Copyright & License** section to `REQUIREMENTS.md` crediting **Sunny** (`Copyright (c) 2026 Sunny`, MIT License) plus third-party attributions (`supernotelib`, `Chaquopy`).
+- Created root `LICENSE` (MIT License) for automatic GitHub license detection.
 
 ## Immediate Next Steps
 1. Initialize Git and push to GitHub (double-check `git status` before first commit so `local.properties` and `app/build/` stay excluded).

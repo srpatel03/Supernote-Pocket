@@ -117,3 +117,15 @@ Configured with `options("--no-deps")` because Chaquopy 17 enforces `--only-bina
 ./gradlew assembleDebug
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
+
+---
+
+## 7. Author, Copyright & License
+
+- **Developer:** Sunny
+- **Copyright:** Copyright (c) 2026 Sunny
+- **License:** Licensed under the **MIT License** — see [LICENSE](LICENSE) for full terms.
+
+### Third-Party Attributions
+- [`supernotelib`](https://github.com/jya-dev/supernote-tool) — Apache License 2.0 (used for on-device `.note` parsing and rendering)
+- [`Chaquopy`](https://chaquo.com/chaquopy/) — MIT License (Python runtime for Android)

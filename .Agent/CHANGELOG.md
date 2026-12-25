@@ -102,3 +102,10 @@
   - Created: `REQUIREMENTS.md`
   - Modified: `.gitignore`
   - Modified: `.Agent/CHANGELOG.md`, `.Agent/TASK_LEDGER.md`, `.Agent/HANDOFF.md`
+
+### CHG-010 — 2026-12-25T13:33:00-05:00
+- **Summary:** Added developer attribution (**Sunny**), `Copyright (c) 2026 Sunny`, MIT License terms, and third-party attributions (`supernotelib`, `Chaquopy`) to `REQUIREMENTS.md`, and created root `LICENSE` (MIT License) for automatic GitHub license detection.
+- **Files Created/Modified:**
+  - Created: `LICENSE`
+  - Modified: `REQUIREMENTS.md`
+  - Modified: `.Agent/CHANGELOG.md`, `.Agent/TASK_LEDGER.md`, `.Agent/HANDOFF.md`

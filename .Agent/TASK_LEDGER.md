@@ -23,3 +23,4 @@
 - [x] Add Gemini Model selector in Options defaulting to `gemini-helium` with live API refresh, custom model ID input, and thinking-part filtering — 2026-12-25 (`CHG-007`)
 - [x] Add bounded in-memory LRU page cache (48 MB) with background next-page prefetch and `bridgeMutex` serialization for instant back/forward navigation — 2026-12-25 (`CHG-008`)
 - [x] Create `REQUIREMENTS.md` and harden `.gitignore` for GitHub publication — 2026-12-25 (`CHG-009`)
+- [x] Add developer attribution (Sunny), MIT copyright section in `REQUIREMENTS.md`, and root `LICENSE` file — 2026-12-25 (`CHG-010`)
