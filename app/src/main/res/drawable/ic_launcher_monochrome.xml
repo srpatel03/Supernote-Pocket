@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal single-color folio page + ink flourish + diagonal stylus (safe zone 30..78) -->
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M35,30h28c2.2,0 4,1.8 4,4v12.2l-3.4,3.4V34.4c0,-0.6 -0.4,-1 -1,-1H35.4c-0.6,0 -1,0.4 -1,1v39.2c0,0.6 0.4,1 1,1h27.2c0.6,0 1,-0.4 1,-1V61.8l3.4,-3.4V74c0,2.2 -1.8,4 -4,4H35c-2.2,0 -4,-1.8 -4,-4V34C31,31.8 32.8,30 35,30z" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M39,46c5,-5 10,-2 13,-7"
+        android:strokeWidth="2.8"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M56.2,63.2L73.5,45.9c1.1,-1.1 2.9,-1.1 4,0c1.1,1.1 1.1,2.9 0,4L60.2,67.2L53.8,69.6L56.2,63.2z" />
+</vector>
