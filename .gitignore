@@ -2,6 +2,8 @@
 .gradle/
 local.properties
 /.idea/
+.vscode/
+.Agent/
 .DS_Store
 Thumbs.db
 /build/
@@ -14,6 +16,8 @@ Thumbs.db
 *.keystore
 *.jks
 *.note
+*.hprof
+*.log
 .env
 .env.*
 google-services.json
